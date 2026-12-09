@@ -1,0 +1,23 @@
+# Push a tag such as v1.0.0 to build a universal app and publish it as a release.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: bash scripts/test.sh
+      - name: Build universal app
+        env:
+          TAG: ${{ github.ref_name }}
+        run: UNIVERSAL=1 ZIP=1 VERSION="${TAG#v}" bash scripts/build.sh
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" dist/DropPath.zip --title "DropPath ${TAG#v}" --generate-notes

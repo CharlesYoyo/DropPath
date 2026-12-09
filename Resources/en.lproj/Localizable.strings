@@ -1,0 +1,45 @@
+/* Menu bar item */
+"tooltip.default" = "DropPath: drop files or folders to copy their paths. Click for the menu.";
+"ax.label" = "DropPath, copy file paths";
+"ax.help" = "Drop files or folders to copy their absolute paths. Click to open the menu.";
+"feedback.copied.one" = "Copied the absolute path of 1 item";
+"feedback.copied.many" = "Copied the absolute paths of %d items";
+"feedback.failed" = "Copy failed. Please try again.";
+
+/* Floating drop zone */
+"zone.idle.title" = "Drop here to copy path";
+"zone.release.title" = "Release to copy path";
+"zone.subtitle" = "DropPath · No need to reach the top edge";
+"zone.copied.title" = "✓ Path copied";
+"zone.copied.subtitle" = "Press ⌘V to paste";
+"zone.failed.title" = "Copy failed";
+"zone.failed.subtitle" = "Drag the items in again";
+
+/* Menu */
+"menu.title" = "DropPath · Drop to copy paths";
+"menu.last.none" = "Nothing copied yet";
+"menu.last.one" = "Copied: %@";
+"menu.last.many" = "Copied the paths of %d items";
+"menu.info.kinds" = "Works with files, folders and multiple selections";
+"menu.info.lines" = "Multiple paths are separated by newlines";
+"menu.zone" = "Show Drop Zone While Dragging";
+"menu.zone.tip" = "Accept files below the menu bar, away from the Mission Control edge";
+"menu.login" = "Launch at Login";
+"menu.login.tip.on" = "DropPath starts when you log in. Click to turn off.";
+"menu.login.tip.pending" = "Waiting for approval in System Settings. Click to cancel.";
+"menu.login.tip.off" = "Start DropPath when you log in to your Mac";
+"menu.login.approve" = "Allow in System Settings…";
+"menu.help" = "How to Use…";
+"menu.quit" = "Quit DropPath";
+
+/* Alerts */
+"login.approve.title" = "Allow DropPath in System Settings";
+"login.approve.body" = "DropPath has asked to start when you log in. Allow DropPath under Login Items to finish setting this up.";
+"login.error.title" = "Couldn’t change Launch at Login";
+"login.error.body" = "%@\n\nMake sure you are running the complete DropPath.app. You can also check Login Items in System Settings.";
+"button.openSettings" = "Open System Settings";
+"button.later" = "Later";
+"button.ok" = "OK";
+"help.title" = "Drag once, and the path is copied.";
+"help.body" = "1. Select files or folders in Finder.\n2. Drag them towards the top of the screen and release over the floating drop zone. There is no need to reach the top edge.\n3. Once the copy is confirmed, press ⌘V to paste the absolute path.\n\nYou can also drop directly on the document-and-arrow icon in the menu bar. Turn off “Show Drop Zone While Dragging” in the menu to hide the floating drop zone.\n\nDrop several items at once to get one path per line. Paths keep their original spaces and characters, with no quotes added.\n\nDropPath reads only the paths of dropped items, never their contents.\nIn Finder, ⌥⌘C also copies a path.";
+"help.dismiss" = "Got It";

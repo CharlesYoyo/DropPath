@@ -1,0 +1,45 @@
+/* Menu bar item */
+"tooltip.default" = "DropPath：拖入文件或文件夹，复制绝对路径；点击打开菜单";
+"ax.label" = "DropPath，复制文件路径";
+"ax.help" = "拖入文件或文件夹即可复制绝对路径，点击打开菜单";
+"feedback.copied.one" = "已复制 1 个项目的绝对路径";
+"feedback.copied.many" = "已复制 %d 个项目的绝对路径";
+"feedback.failed" = "复制失败，请重试";
+
+/* Floating drop zone */
+"zone.idle.title" = "拖到这里，复制路径";
+"zone.release.title" = "松开，复制路径";
+"zone.subtitle" = "DropPath · 无需碰到屏幕顶边";
+"zone.copied.title" = "✓ 路径已复制";
+"zone.copied.subtitle" = "按 ⌘V 即可粘贴";
+"zone.failed.title" = "复制失败";
+"zone.failed.subtitle" = "请重新拖入文件或文件夹";
+
+/* Menu */
+"menu.title" = "DropPath · 拖入即复制路径";
+"menu.last.none" = "尚未复制路径";
+"menu.last.one" = "已复制：%@";
+"menu.last.many" = "已复制 %d 个项目的路径";
+"menu.info.kinds" = "支持文件、文件夹和多选";
+"menu.info.lines" = "多个路径按行分隔，可直接粘贴";
+"menu.zone" = "拖拽时显示接收区";
+"menu.zone.tip" = "在菜单栏下方接收文件，避免触发调度中心";
+"menu.login" = "开机自动启动";
+"menu.login.tip.on" = "登录 Mac 时自动启动 DropPath；点击关闭";
+"menu.login.tip.pending" = "等待系统批准；点击取消自动启动";
+"menu.login.tip.off" = "登录 Mac 时自动启动 DropPath";
+"menu.login.approve" = "在系统设置中允许自动启动…";
+"menu.help" = "使用说明…";
+"menu.quit" = "退出 DropPath";
+
+/* Alerts */
+"login.approve.title" = "请在系统设置中允许自动启动";
+"login.approve.body" = "DropPath 已申请在登录 Mac 时启动。请在「登录项」中允许 DropPath，即可完成设置。";
+"login.error.title" = "无法更改开机自动启动";
+"login.error.body" = "%@\n\n请确认正在运行完整的 DropPath.app，也可以在系统设置的「登录项」中检查设置。";
+"button.openSettings" = "打开系统设置";
+"button.later" = "稍后";
+"button.ok" = "好";
+"help.title" = "拖一下，路径就复制好了。";
+"help.body" = "1. 在 Finder 中选中文件或文件夹。\n2. 拖向屏幕上方，在浮动接收区内松开鼠标，无需碰到屏幕顶边。\n3. 显示复制成功后，按 ⌘V 粘贴绝对路径。\n\n也可以直接拖到菜单栏的文档箭头图标。菜单中的「拖拽时显示接收区」可关闭浮动接收区。\n\n可一次拖入多个项目，每行一个路径。路径保留原始空格和中文，不额外添加引号。\n\nDropPath 只读取拖入项目的路径，不读取文件内容。\n也可以在 Finder 中使用 ⌥⌘C 复制路径。";
+"help.dismiss" = "知道了";
