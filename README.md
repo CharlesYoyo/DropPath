@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.png" width="128" alt="DropPath icon"></p>
 <h1 align="center">DropPath</h1>
 <p align="center">Drag a file to the menu bar. Its path is on your clipboard.</p>
-<p align="center"><a href="https://charles39.github.io/DropPath/">Website</a> · <b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><a href="https://charlesyoyo.github.io/DropPath/">Website</a> · <b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
 DropPath is a tiny native macOS menu bar app. Drag files or folders from Finder onto its icon and their absolute paths are copied, ready to paste into a terminal, an editor or a chat with an AI assistant.
 
@@ -16,7 +16,7 @@ DropPath is a tiny native macOS menu bar app. Drag files or folders from Finder 
 
 Requires macOS 13 or later, on Apple silicon or Intel.
 
-1. Download `DropPath.zip` from the [latest release](https://github.com/charles39/DropPath/releases/latest).
+1. Download `DropPath.zip` from the [latest release](https://github.com/CharlesYoyo/DropPath/releases/latest).
 2. Unzip it and move `DropPath.app` to your Applications folder.
 3. The first time you open it, macOS says it cannot verify the developer. DropPath is free and open source and has not paid for Apple's certification; nothing is wrong with the app. Allow it once:
    1. Double-click DropPath, then click **Done** in the warning.

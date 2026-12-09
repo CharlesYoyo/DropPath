@@ -5,11 +5,11 @@
     <key>CFBundleDevelopmentRegion</key><string>en</string>
     <key>CFBundleLocalizations</key><array><string>en</string><string>zh-Hans</string></array>
     <key>CFBundleExecutable</key><string>DropPath</string>
-    <key>CFBundleIdentifier</key><string>io.github.charles39.DropPath</string>
+    <key>CFBundleIdentifier</key><string>io.github.charlesyoyo.DropPath</string>
     <key>CFBundleName</key><string>DropPath</string>
     <key>CFBundleDisplayName</key><string>DropPath</string>
     <key>CFBundleIconFile</key><string>AppIcon</string>
-    <key>NSHumanReadableCopyright</key><string>Copyright © 2026 charles39. MIT License.</string>
+    <key>NSHumanReadableCopyright</key><string>Copyright © 2026 CharlesYoyo. MIT License.</string>
     <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
     <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleShortVersionString</key><string>1.0.0</string>

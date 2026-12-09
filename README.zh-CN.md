@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.png" width="128" alt="DropPath 图标"></p>
 <h1 align="center">DropPath</h1>
 <p align="center">把文件拖到菜单栏，路径就复制好了。</p>
-<p align="center"><a href="https://charles39.github.io/DropPath/">官网</a> · <a href="README.md">English</a> · <b>简体中文</b></p>
+<p align="center"><a href="https://charlesyoyo.github.io/DropPath/">官网</a> · <a href="README.md">English</a> · <b>简体中文</b></p>
 
 原生 macOS 菜单栏工具。把 Finder 中的文件或文件夹拖到菜单栏图标上，即可复制绝对路径。
 
@@ -17,7 +17,7 @@
 
 需要 macOS 13 或更高版本，支持 Apple 芯片和 Intel。
 
-1. 从[最新发布](https://github.com/charles39/DropPath/releases/latest)下载 `DropPath.zip`。
+1. 从[最新发布](https://github.com/CharlesYoyo/DropPath/releases/latest)下载 `DropPath.zip`。
 2. 解压后把 `DropPath.app` 拖到「应用程序」。
 3. 首次打开时，macOS 会提示无法验证开发者。这是因为 DropPath 是免费的开源软件，没有付费申请 Apple 的认证，不代表应用有问题。放行一次即可：
    1. 双击打开 DropPath，在弹出的提示里点「完成」。
