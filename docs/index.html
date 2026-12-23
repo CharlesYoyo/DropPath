@@ -9,8 +9,34 @@
 <meta property="og:description" content="Drag a file to the menu bar. Paste its path.">
 <meta property="og:image" content="https://charlesyoyo.github.io/DropPath/icon.png">
 <link rel="icon" type="image/png" href="icon.png">
+<script>
+/* Google Analytics 4, for this website only; the app has no networking code.
+   Nothing loads until GA_ID is set, or anywhere but the live site. */
+const GA_ID = 'G-SQBWEQ0XLK';
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+if (/^G-[A-Z0-9]+$/.test(GA_ID) && location.hostname === 'charlesyoyo.github.io') {
+  // No advertising use anywhere. No analytics cookies in the EEA, UK and Switzerland, where they need prior consent.
+  gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  gtag('consent', 'default', {
+    analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+  });
+  gtag('js', new Date());
+  gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(tag);
+  // Delegated, because switching language replaces some of the links.
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href$="/releases/latest"]');
+    if (link) gtag('event', 'download_click', { placement: link.classList.contains('button') ? 'hero' : 'install' });
+  });
+}
+</script>
 <style>
-/* No web fonts and no third-party requests: the page keeps the app's promise. */
+/* No web fonts. The only third-party request is the analytics tag above. */
 :root {
   --bg: #F4F7FB;
   --panel: #FFFFFF;
@@ -219,6 +245,7 @@ h2 { margin: 0 0 2rem; font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.1
 
 footer { margin-top: 6rem; border-top: 1px solid var(--line); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding-top: 1.75rem; padding-bottom: 2.5rem; font-size: 0.92rem; color: var(--muted); }
+footer .privacy { flex-basis: 100%; }
 
 @media (max-width: 720px) {
   .hero { padding-top: 1.5rem; }
@@ -348,6 +375,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="wrap">
     <span data-i18n-html="foot1">DropPath is released under the <a href="https://github.com/CharlesYoyo/DropPath/blob/main/LICENSE">MIT License</a>.</span>
     <span data-i18n-html="foot2">Found a problem? <a href="https://github.com/CharlesYoyo/DropPath/issues">Open an issue</a>.</span>
+    <span class="privacy" data-i18n="foot3">This website uses Google Analytics to count visits. The DropPath app itself never connects to the internet.</span>
   </div>
 </footer>
 
@@ -389,7 +417,8 @@ const T = {
     copy: 'Copy command', copied: 'Command copied',
     build: 'Prefer to build it yourself? Clone the repository and run <span class="path">bash scripts/build.sh</span>. You need the Xcode Command Line Tools.',
     foot1: 'DropPath is released under the <a href="https://github.com/CharlesYoyo/DropPath/blob/main/LICENSE">MIT License</a>.',
-    foot2: 'Found a problem? <a href="https://github.com/CharlesYoyo/DropPath/issues">Open an issue</a>.'
+    foot2: 'Found a problem? <a href="https://github.com/CharlesYoyo/DropPath/issues">Open an issue</a>.',
+    foot3: 'This website uses Google Analytics to count visits. The DropPath app itself never connects to the internet.'
   },
   zh: {
     title: 'DropPath：把文件拖到菜单栏，路径就复制好了',
@@ -427,7 +456,8 @@ const T = {
     copy: '复制命令', copied: '命令已复制',
     build: '想自己构建？克隆仓库后运行 <span class="path">bash scripts/build.sh</span>，需要 Xcode Command Line Tools。',
     foot1: 'DropPath 以 <a href="https://github.com/CharlesYoyo/DropPath/blob/main/LICENSE">MIT 许可证</a>发布。',
-    foot2: '遇到问题？<a href="https://github.com/CharlesYoyo/DropPath/issues">提交 issue</a>。'
+    foot2: '遇到问题？<a href="https://github.com/CharlesYoyo/DropPath/issues">提交 issue</a>。',
+    foot3: '本网站使用 Google Analytics 统计访问量。DropPath 应用本身从不联网。'
   }
 };
 
